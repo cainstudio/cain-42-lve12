@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "lve12",
+ "files": {
+  "LVE12_ENGINE_FREEZE.json": "ecc434670a8de451b986db16452ee2cdea19e3ff072793ce560f2c779a040c99",
+  "LVE12_PREREGISTRATION.json": "0ed84e43f64934fcc6bd383c13e5d4f5b06e45b3d9999fa8b77b47d8fab57d52",
+  "LVE12_ROWS.json": "79fe3c21743472d71222fe30a5940f4c911a89a92b54cd002fb976315384bc10",
+  "SALTS.commitment.json": "227def4f064ba5a63dfbc920aca99fbd29abf3a1ffde988e1f9ce6efd10b75f2",
+  "SALTS.revealed.json": "905e9c700290bf9350c99b50e997bb67c6b904af969cd20013e81754fd80aae2",
+  "LVE12_RUN_REPORT.json": "5c0033c475f11cb629bd30f53fc7ca84b7883decc319187315794bdaaef4714b",
+  "LVE12_VERIFICATION_RESULTS.json": "a2a27fac328e613f59b7ce0f23d7eaa37147521eaf951897890c22f89eb7ca34",
+  "SALTS.private.json": "0fa8de1fd457689a2be96a3eb24a94e67446e7bede430c322ce98f152e6ebbfc",
+  "bundle/LVE12_ENGINE_FREEZE.json": "ecc434670a8de451b986db16452ee2cdea19e3ff072793ce560f2c779a040c99",
+  "bundle/LVE12_PREREGISTRATION.json": "0ed84e43f64934fcc6bd383c13e5d4f5b06e45b3d9999fa8b77b47d8fab57d52",
+  "bundle/LVE12_ROWS.json": "79fe3c21743472d71222fe30a5940f4c911a89a92b54cd002fb976315384bc10",
+  "bundle/SALTS.commitment.json": "227def4f064ba5a63dfbc920aca99fbd29abf3a1ffde988e1f9ce6efd10b75f2",
+  "bundle/MANIFEST.json": "095cca7007e2c8dbd39f9258d857e22d14953e4999fce1ff5c1fed357186dce2",
+  "bundle/SALTS.revealed.json": "905e9c700290bf9350c99b50e997bb67c6b904af969cd20013e81754fd80aae2",
+  "bundle/LVE12_RUN_REPORT.json": "5c0033c475f11cb629bd30f53fc7ca84b7883decc319187315794bdaaef4714b",
+  "bundle/LVE12_VERIFICATION_RESULTS.json": "a2a27fac328e613f59b7ce0f23d7eaa37147521eaf951897890c22f89eb7ca34",
+  "bundle/verify_lve12_offline.py": "a3f8ed555350edc0cbb8cbc4131b917b64939e19df7d25716bb1686cc418cc7b",
+  "bundle/MERKLE_ROOT.txt": "21edd3dac7a3b9c41e0f9e67dc6fa681a1612dbbaba14547c80ee54ae7b498c9"
+ },
+ "count": 18
+}
